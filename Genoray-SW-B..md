@@ -1,6 +1,7 @@
 ## Theia 설치 파일 저장소입니다.
 
 ### Theia 설치 파일은 다음 페이지에서 다운로드 가능합니다.
+Updated AadvaStation Rev.2577
 https://github.com/geno-sw2/TheiaRelease/releases
 
 ### PortView
