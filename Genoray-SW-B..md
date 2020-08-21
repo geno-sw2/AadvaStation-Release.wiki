@@ -13,8 +13,10 @@ https://github.com/geno-sw2/TheiaRelease/releases/download/0.0/PortView.exe
 https://github.com/geno-sw2/TheiaRelease/releases/download/0.0/SMARF_1.0.0.1.exe
 
 ### Implant Library
-KR - https://github.com/geno-sw2/TheiaRelease/releases/download/0.3/Implant_Library.KOR.zip
-JP - https://github.com/geno-sw2/TheiaRelease/releases/download/0.3/Implant_Library.GC.zip
+###KR
+https://github.com/geno-sw2/TheiaRelease/releases/download/0.3/Implant_Library.KOR.zip
+###JP
+https://github.com/geno-sw2/TheiaRelease/releases/download/0.3/Implant_Library.GC.zip
 
 
 
