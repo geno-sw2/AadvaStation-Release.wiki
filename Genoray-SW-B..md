@@ -4,7 +4,7 @@
 https://github.com/geno-sw2/TheiaRelease/releases
 
 ### AadvaStation Rev.2577
-https://github.com/geno-sw2/TheiaRelease/releases/download/0.2/AadvaStation_Setup.exe
+https://github.com/geno-sw2/TheiaRelease/releases/tag/0.2
 
 ### PortView
 https://github.com/geno-sw2/TheiaRelease/releases/download/0.0/PortView.exe
