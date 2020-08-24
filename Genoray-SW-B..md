@@ -2,6 +2,7 @@
 
 ### The installation file can be downloaded from the this page
 https://github.com/geno-sw2/TheiaRelease/releases
+https://github.com/geno-sw2/AadvaStation-Release/releases
 
 ### AadvaStation Rev.2577
 https://github.com/geno-sw2/TheiaRelease/releases/tag/0.2
