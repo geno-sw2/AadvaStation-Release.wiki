@@ -1,6 +1,6 @@
-## Theia 설치 파일 저장소입니다.
+## This is the repository for installation files
 
-### Theia 설치 파일은 다음 페이지에서 다운로드 가능합니다.
+### The installation file can be downloaded from the this page
 https://github.com/geno-sw2/TheiaRelease/releases
 
 ### AadvaStation Rev.2577
