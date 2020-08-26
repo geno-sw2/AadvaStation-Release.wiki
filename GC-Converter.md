@@ -1,0 +1,6 @@
+### Converter Release
+
+### When failed to DB load
+If failed to DB load, MDB x64-bit driver must be installed.
+(If you have MS Office 10 or higher installed, there is no problem. If it is less than MS Office 10, please uninstall MS Office and install the driver below.)
+
